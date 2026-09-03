@@ -36,3 +36,5 @@ build/
 /vendor/
 /fastlane/README.md
 /fastlane/report.xml
+config.bat
+node_modules
